@@ -4,7 +4,7 @@ Netigate, Norkarts offisielle. Mange muligheter for å analysere svar grundig. L
 
 [https://www.netigate.se](https://www.netigate.se)
 
-Usabilityhub. Lar deg gjennomføre enkel brukerundersøkelse. 
+Usabilityhub. Lar deg gjennomføre enkel brukerundersøkelse. Må betale hvis man ønsker mer enn en undersøkelse på samme link. 
 - Hvilket forslag liker du best
 - Hvor mye husker du etter 5 sekund
 - Hvor ville du klikket for å finne... 
