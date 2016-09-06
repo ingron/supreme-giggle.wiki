@@ -8,5 +8,5 @@ Usabilityhub. Lar deg gjennomføre enkel brukerundersøkelse.
 - Hvilket forslag liker du best
 - Hvor mye husker du etter 5 sekund
 - Hvor ville du klikket for å finne... 
-![https://usabilityhub.com/](https://usabilityhub.com/)
+![https://usabilityhub.com/](http://1dj7ia2prpz93pxo7t32a2j1.wpengine.netdna-cdn.com/wp-content/uploads/2015/04/UsabilityHub-HeatMap.jpg)
 [https://usabilityhub.com/](https://usabilityhub.com/)
